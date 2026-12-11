@@ -42,7 +42,7 @@ Type: Tests · Target: Windows · Expressions: VisualBasic · Studio: 26.10.1
 <!-- discovery-metadata: cs=0 xaml=15 deps=3 -->
 ## Project context
 
-- `TestCases/BNCMS_<n>/TC<nn>_*.xaml`: Given-When-Then test cases for BNCMS:159 (TC01-TC04), BNCMS:160 (TC01-TC04) and BNCMS:161 (TC01-TC02), registered in `project.json` `fileInfoCollection`. Test data are `in_*` arguments; `TODO:` defaults are placeholders.
+- `TestCases/BNCMS_<n>/TC<nn>_*.xaml`: Given-When-Then test cases for BNCMS:159 (TC01-TC04), BNCMS:160 (TC01-TC04) and BNCMS:161 (TC01-TC02), registered in `project.json` `fileInfoCollection`. Test data are `in_*` arguments whose defaults are working demo values (one HICN per test case, e.g. `TC15901`); records persist in the simulator, so reset its data before re-running.
 - `Workflows/CWF/`: one reusable workflow per CWF screen (PostMspRecord, ReadMspHistory, PostHhEpisode, SubmitInstitutionalClaim), invoked by the test cases.
 - UI targets point at the deployed CWF Simulator (`https://uipathlabstestcloud.staging.uipath.host/cwf-simulator`, Chrome, sign-in required) through Object Repository app "CWF Simulator" (one screen, all four tabs). Each screen workflow first clicks its tab. Cards use `InteractionMode="DebuggerApi"`. `validate`/`build` are clean.
 - `main` in `project.json` names `Main.xaml`, which does not exist (scaffold state).

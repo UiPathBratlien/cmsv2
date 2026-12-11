@@ -8,7 +8,7 @@
 ## Layout
 
 - `TestCase.xaml`: the scaffold's blank test case.
-- `TestCases/BNCMS_<n>/TC<nn>_*.xaml`: low-code Given-When-Then test cases, one per manual Test Manager test case (BNCMS:159 TC01-TC04, BNCMS:160 TC01-TC04, BNCMS:161 TC01-TC02). Test data are `in_*` arguments; defaults starting with `TODO:` are placeholders to replace.
+- `TestCases/BNCMS_<n>/TC<nn>_*.xaml`: low-code Given-When-Then test cases, one per manual Test Manager test case (BNCMS:159 TC01-TC04, BNCMS:160 TC01-TC04, BNCMS:161 TC01-TC02). Test data are `in_*` arguments whose defaults are working demo values (one HICN per test case, e.g. `TC15901`; providers HH0001/HH0002/HH0101). Records persist in the simulator, so reset its data (or change the HICN) before re-running a case.
 - `Workflows/CWF/*.xaml`: one reusable workflow per CWF screen, invoked by the test cases:
   - `PostMspRecord.xaml`: post an MSP record (HICN, MSP type, validity, status, effective date); returns disposition and error codes.
   - `ReadMspHistory.xaml`: read a beneficiary's MSP record history text.
