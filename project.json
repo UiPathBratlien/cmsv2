@@ -1,0 +1,129 @@
+{
+  "name": "CMSv2",
+  "projectId": "b8e521d4-ef43-4601-82f4-b428c577d688",
+  "description": "Test Automation Project",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.System.Activities": "[26.10.1]",
+    "UiPath.Testing.Activities": "[26.10.0]",
+    "UiPath.UIAutomation.Activities": "[26.10.8]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.1",
+  "studioVersion": "26.10.1.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Tests",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "1afc25f4-e785-4720-addc-f21a583cc13c",
+        "testCaseType": "TestCase",
+        "fileName": "TestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "b2e41cd8-aa16-4701-805c-f39c3ebe7b15",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_159\\TC01_IRecordAccepted_NoDuplicateWithin100Days.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "2a5642a2-dade-44db-9100-323136dee2a2",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_159\\TC02_IRecordRejectedSP20_DuplicateOpenWithin100Days.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "905a13b7-6af3-45a1-b874-a5a0f4e4895f",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_159\\TC03_IRecordRejectedSP20_DuplicateDeletedWithin100Days.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "24e458f0-cc2b-4a6b-94ff-64beba9c32cf",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_159\\TC04_IRecord100DayBoundary.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "c2157ccc-ea5d-4bac-bd87-bc8914dbe286",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_160\\TC01_CalcitoninClaimAccepted_SameEpisodeProvider.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "1f01e6fe-898d-42c1-81b3-b5fc1c4cbefb",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_160\\TC02_CalcitoninClaimRejected5384_DifferentProvider.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "28a5bbf8-7011-449d-8f9f-d19fe92abf0f",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_160\\TC03_CalcitoninClaimBeforeOct2000_NotSubjectTo5384.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "22c76ab0-c82e-44a6-a177-e0bb7842367d",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_160\\TC04_CalcitoninClaimOct2000Boundary_Triggers5384.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "6c7339e0-798f-49b0-af00-136edc73e29f",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_161\\TC01_HhFinalClaimAccepted_LineDateWithinEpisode.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "8b6ac364-c742-4bd0-bc25-cae5415b4fb6",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\BNCMS_161\\TC02_HhFinalClaimRejected5386_LineDateOutsideEpisode.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows",
+  "dotNetVersion": "net10.0"
+}
