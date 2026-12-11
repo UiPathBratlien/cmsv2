@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qcfQdASReUKxqkCjjKSm3w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1095, 550, 245, 80" DesignTimeScaleFactor="2.5" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='HH episode' id='tab-episode' tag='BUTTON' /&gt;" Guid="eadc546a-3d37-4ff7-99d4-860933205e54" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="0" />
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0e4cc828767720f608060418cfaf7f9b.jpg" xmlns="">0yt4VvAsBBUeM0j2t5CAdzg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

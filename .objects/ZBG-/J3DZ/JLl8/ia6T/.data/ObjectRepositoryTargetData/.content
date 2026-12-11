@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ST6zCqC3U0iHJLkMlTsi6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="539, 1297, 892, 90" DesignTimeScaleFactor="2.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='HH PPS episode' parentid='radix-_r_*_-content-episode' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='ep-end-date' tag='INPUT' type='' aaname='Episode end date' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="aec20f87-9d2b-4bf0-8501-02cdefcfa2e3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="539, 1242, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Episode end date' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='Episode end date' /&gt;" Guid="6f9a8328-d513-4053-b24d-b7971eacb62e" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b2487f0e0e75a081f7b0c88e4cf7082f.jpg" xmlns="">0Bmgh-IWkLEmYkaPSfgye1w</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

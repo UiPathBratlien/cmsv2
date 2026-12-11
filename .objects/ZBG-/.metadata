@@ -1,0 +1,13 @@
+﻿{
+  "Name": "CWF Simulator",
+  "Description": "CWF Simulator coded web app on uipathlabstestcloud staging; demo of CMS Common Working File screens",
+  "Type": "App",
+  "Id": "ZBG--rOKekqCEjuMHZbFGQ",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/ZBG--rOKekqCEjuMHZbFGQ",
+  "Created": "2026-12-11T23:33:13.1244134Z",
+  "Updated": "2026-12-11T23:33:13.1244134Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

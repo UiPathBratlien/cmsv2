@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP Submit Button",
+  "Description": "Submit button of the MSP record entry form",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "VNEa5aFNDE2Z6PNz_gSzRw",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/VNEa5aFNDE2Z6PNz_gSzRw",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.7457268Z",
+  "Updated": "2026-12-11T23:34:05.7457268Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

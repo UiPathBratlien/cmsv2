@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010 sads" x:Class="Workflows_CWF_PostHhEpisode" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sads="http://schemas.microsoft.com/netfx/2010/xaml/activities/debugger" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap2010" x:Class="Workflows_CWF_PostHhEpisode" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
     <x:Property Name="in_Hicn" Type="InArgument(x:String)" />
     <x:Property Name="in_ProviderNumber" Type="InArgument(x:String)" />
@@ -7,6 +7,7 @@
     <x:Property Name="in_CancellationIndicator" Type="InArgument(x:String)" />
     <x:Property Name="out_Disposition" Type="OutArgument(x:String)" />
   </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
       <x:String>System</x:String>
@@ -37,14 +38,28 @@
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence DisplayName="Post Home Health PPS episode on CWF" sap2010:WorkflowViewState.IdRef="Sequence_1">
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="TODO Indicate — Use Application (CWF HH PPS episode screen)" HealingAgentBehavior="Job" IsDisplayNameAuto="False" ScopeGuid="7f190d97-2e59-47c4-b759-3000c964c06c" Version="V2" sap2010:WorkflowViewState.IdRef="NApplicationCard_1">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application (CWF HH PPS episode screen)" HealingAgentBehavior="Job" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="7f190d97-2e59-47c4-b759-3000c964c06c" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
           <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_2">
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="TODO Indicate — Type beneficiary HICN" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" Text="[in_Hicn]" Version="V5" sap2010:WorkflowViewState.IdRef="NTypeInto_1">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Open the HH episode tab" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="qcfQdASReUKxqkCjjKSm3w" DesignTimeRectangle="1095, 550, 245, 80" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='HH episode' id='tab-episode' tag='BUTTON' /&gt;" Guid="eadc546a-3d37-4ff7-99d4-860933205e54" InformativeScreenshot="0e4cc828767720f608060418cfaf7f9b.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/VC8p9xYUsk-0wGqbeE5apQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type beneficiary HICN" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_1" Text="[in_Hicn]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="7xYOY8q8kUm6ZxrAWCwc1Q" DesignTimeRectangle="539, 1057, 892, 90" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='HH PPS episode' parentid='radix-_r_*_-content-episode' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='ep-hicn' tag='INPUT' type='' aaname='Beneficiary HICN' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="09d214fa-0c94-405c-9d91-be0e0346919f" InformativeScreenshot="5b2eb66a03dca9ee7d27640c60b515f2.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/3pM-tyJNuESwATfdQORTmQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="539, 1002, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' aaname='Beneficiary HICN' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='Beneficiary HICN' /&gt;" Guid="83fa88f2-ff4e-4b20-98cc-def606fb75b0" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
               <uix:NTypeInto.VerifyOptions>
                 <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
                   <uix:VerifyExecutionTypeIntoOptions.Retry>
@@ -56,7 +71,16 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="TODO Indicate — Type episode provider number" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" Text="[in_ProviderNumber]" Version="V5" sap2010:WorkflowViewState.IdRef="NTypeInto_2">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type episode provider number" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_2" Text="[in_ProviderNumber]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="72NK6hO1z021N9IxuCtm0g" DesignTimeRectangle="1471, 1057, 892, 90" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='HH PPS episode' parentid='radix-_r_*_-content-episode' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='ep-provider' tag='INPUT' type='' aaname='Episode provider number' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6a05e439-0068-4f5c-9ca0-56394570e30a" InformativeScreenshot="f1ccde80cfc09b8872f0b54ea73cabe6.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/4lAuxzmAdkSlche_LC84DA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="1471, 1002, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Episode provider number' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='Episode provider number' /&gt;" Guid="616f2e21-e879-4cdf-ba75-3cfd7a0cca71" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
               <uix:NTypeInto.VerifyOptions>
                 <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
                   <uix:VerifyExecutionTypeIntoOptions.Retry>
@@ -68,7 +92,16 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="TODO Indicate — Type episode start date" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" Text="[in_EpisodeStartDate]" Version="V5" sap2010:WorkflowViewState.IdRef="NTypeInto_3">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type episode start date" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_3" Text="[in_EpisodeStartDate]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="88RJZe8jzEScIosu9r_7Iw" DesignTimeRectangle="2403, 1057, 892, 90" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='HH PPS episode' parentid='radix-_r_*_-content-episode' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='ep-start-date' tag='INPUT' type='' aaname='Episode start date' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c3c3c10c-53bd-4f87-bebf-64c4559269ce" InformativeScreenshot="b031981c371d5d6d78bc9def8a4474e1.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/auFVT9H7cUqYyWy-PqV1sQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="2403, 1002, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Episode start date' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='Episode start date' /&gt;" Guid="996a0a18-e7cb-4db7-9ac1-fdc762e430fd" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
               <uix:NTypeInto.VerifyOptions>
                 <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
                   <uix:VerifyExecutionTypeIntoOptions.Retry>
@@ -80,7 +113,16 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="TODO Indicate — Type episode end date" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" Text="[in_EpisodeEndDate]" Version="V5" sap2010:WorkflowViewState.IdRef="NTypeInto_4">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type episode end date" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_4" Text="[in_EpisodeEndDate]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="ST6zCqC3U0iHJLkMlTsi6Q" DesignTimeRectangle="539, 1297, 892, 90" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='HH PPS episode' parentid='radix-_r_*_-content-episode' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='ep-end-date' tag='INPUT' type='' aaname='Episode end date' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="aec20f87-9d2b-4bf0-8501-02cdefcfa2e3" InformativeScreenshot="b2487f0e0e75a081f7b0c88e4cf7082f.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/ia6TdFKXgUuXMworMjL9RQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="539, 1242, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Episode end date' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='Episode end date' /&gt;" Guid="6f9a8328-d513-4053-b24d-b7971eacb62e" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
               <uix:NTypeInto.VerifyOptions>
                 <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
                   <uix:VerifyExecutionTypeIntoOptions.Retry>
@@ -92,7 +134,16 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="TODO Indicate — Type cancellation indicator" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" Text="[in_CancellationIndicator]" Version="V5" sap2010:WorkflowViewState.IdRef="NTypeInto_5">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type cancellation indicator" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_5" Text="[in_CancellationIndicator]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="3_w4Ce3FO0a2B_sP6kj95w" DesignTimeRectangle="1471, 1297, 892, 90" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='HH PPS episode' parentid='radix-_r_*_-content-episode' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='ep-cancellation' tag='INPUT' type='' aaname='Cancellation indicator' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="8a42d593-8c7a-4830-b0b3-543b2ab31f42" InformativeScreenshot="540e3562e26c492ba0b1aa0b20f26f4a.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/DLl6AtOnpkeIAsQGOLGP2Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="1471, 1242, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Cancellation indicator' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='Cancellation indicator' /&gt;" Guid="62a239bd-7805-48c1-8f32-8fcd30fbce76" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
               <uix:NTypeInto.VerifyOptions>
                 <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
                   <uix:VerifyExecutionTypeIntoOptions.Retry>
@@ -104,8 +155,16 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="TODO Indicate — Click Post episode" HealingAgentBehavior="SameAsCard" KeyModifiers="None" MouseButton="Left" Version="V5" sap2010:WorkflowViewState.IdRef="NClick_1" />
-            <uix:NGetText DisplayName="TODO Indicate — Read episode posting disposition" HealingAgentBehavior="SameAsCard" TextString="[out_Disposition]" Version="V5" sap2010:WorkflowViewState.IdRef="NGetText_1" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click Post episode" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="kwqjLjKbw0aeCr8OSirkow" DesignTimeRectangle="539, 1482, 282, 100" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='HH PPS episode' tag='FORM' visibleinnertext='*Episode provider number*' /&gt;&lt;webctrl id='ep-post' tag='BUTTON' /&gt;" Guid="5a278d79-f7bd-43f3-a004-1bd1487f96f2" InformativeScreenshot="9bf522186e64e298de7608a5d900ee23.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/6REX-jzJvUmk8H1AvfAZzA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NGetText DisplayName="Read episode posting disposition" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NGetText_1" TextString="[out_Disposition]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable ContentHash="RionFk8KTESrsHtsOzSnzg" DesignTimeRectangle="796, 1685, 35, 47" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ep-disposition' tag='SPAN' /&gt;" Guid="fc16f64b-ac52-4576-a47e-f79aadd90c59" InformativeScreenshot="afcbaeec8e81045c14fb2acd9cb84bfa.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/NpMMxPurVUipQqL_bqfCCw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NGetText.Target>
+            </uix:NGetText>
           </Sequence>
         </ActivityAction>
       </uix:NApplicationCard.Body>
@@ -117,7 +176,11 @@
         </ActivityFunc>
       </uix:NApplicationCard.OCREngine>
       <uix:NApplicationCard.TargetApp>
-        <uix:TargetApp Area="0, 0, 0, 0" Version="V3" />
+        <uix:TargetApp Area="-16, -16, 3872, 2312" BrowserType="Chrome" ContentHash="TT4jmNxfeEW99KKlqN4lkg" InformativeScreenshot="55f8d0aba5e5c5f6d633d5f40ea60965.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ" Selector="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" Url="https://uipathlabstestcloud.staging.uipath.host/cwf-simulator" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
       </uix:NApplicationCard.TargetApp>
     </uix:NApplicationCard>
   </Sequence>

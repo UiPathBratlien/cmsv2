@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP Disposition Value",
+  "Description": "Disposition value in the MSP record entry result panel",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JncQOK4c00WcOk6VDlPAoQ",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/JncQOK4c00WcOk6VDlPAoQ",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.8174342Z",
+  "Updated": "2026-12-11T23:34:05.8174342Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

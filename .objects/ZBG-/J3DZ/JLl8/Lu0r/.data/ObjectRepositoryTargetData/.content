@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-xez7YN8hEuL85xLDO29GA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="857, 1864, 2396, 50" DesignTimeScaleFactor="2.5" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='clm-messages' tag='DD' /&gt;" Guid="c3259c7a-2c91-43ee-817d-d217c9668b33" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="0" />
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="061d23edee2ded62ba9779b295c7edd2.jpg" xmlns="">0EpdYM-tANkCzLHMK1eyPaw</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

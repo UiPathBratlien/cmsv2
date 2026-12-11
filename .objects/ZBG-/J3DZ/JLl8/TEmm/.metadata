@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP Record Entry Tab",
+  "Description": "Tab that opens the MSP record entry screen, in the screen tab list",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "TEmmffH2FU6oJDx8v8_pEw",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/TEmmffH2FU6oJDx8v8_pEw",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.1343782Z",
+  "Updated": "2026-12-11T23:34:05.1343782Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

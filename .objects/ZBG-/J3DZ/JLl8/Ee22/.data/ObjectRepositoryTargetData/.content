@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="AU1E1OVtOEOcR2Pkdo9MHQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1490, 1297, 892, 90" DesignTimeScaleFactor="2.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='MSP record entry' parentid='radix-_r_*_-content-msp' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='msp-effective-date' tag='INPUT' type='' aaname='Effective date' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="dee55d36-41cd-47bc-a9e3-4711b5174a5c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="1490, 1242, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Effective date' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='Effective date' /&gt;" Guid="2d073915-d3dc-4d27-bf24-2d6e828ed702" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4005a76f68f9e60dc9af986c94715cff.jpg" xmlns="">0ixvt82feekyDoNMncbR72g</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

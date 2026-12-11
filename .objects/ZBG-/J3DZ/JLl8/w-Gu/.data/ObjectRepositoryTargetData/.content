@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WOTrWKT3FkiGZwsRbIlrFw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="558, 1297, 892, 90" DesignTimeScaleFactor="2.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='MSP record entry' parentid='radix-_r_*_-content-msp' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='msp-status' tag='INPUT' type='' aaname='Record status' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="e3f7aed6-4c45-41c5-8885-5cfd31fc9323" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="558, 1242, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Record status' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='Record status' /&gt;" Guid="09b96c56-6b66-4538-830f-0a0068b9f519" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="dfb9bdfddd52a188efd1f1e7d20d13ca.jpg" xmlns="">0IeI-RBMqv0a73-8SLaIGkQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

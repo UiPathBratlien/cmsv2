@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fYIc_6ggL0u5CHWbs_6DQA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1490, 1057, 892, 90" DesignTimeScaleFactor="2.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='MSP history inquiry' parentid='radix-_r_*_-content-history' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='hist-type' tag='INPUT' type='' aaname='MSP type filter' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a78f19e6-c9fb-464c-a590-042c80b0bff3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="1490, 1002, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='MSP type filter' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='MSP type filter' /&gt;" Guid="8918390e-a080-4813-acfb-fd3fd82d8d7a" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="39cfa6340bac6fcc76ee79daa432b5cb.jpg" xmlns="">060EtMcFC3UueJ0lIqT6ulA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

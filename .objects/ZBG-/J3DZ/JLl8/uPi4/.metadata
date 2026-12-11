@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP Messages Value",
+  "Description": "Messages value in the MSP record entry result panel",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "uPi4_g2GP0OGkHefiutV4Q",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/uPi4_g2GP0OGkHefiutV4Q",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.9511921Z",
+  "Updated": "2026-12-11T23:34:05.9511921Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

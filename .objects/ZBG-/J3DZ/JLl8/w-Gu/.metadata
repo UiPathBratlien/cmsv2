@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP Record Status Input",
+  "Description": "Record status text box on the MSP record entry form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "w-GuXipW7kqBmJgwYg0ziA",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/w-GuXipW7kqBmJgwYg0ziA",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.5114617Z",
+  "Updated": "2026-12-11T23:34:05.5114617Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

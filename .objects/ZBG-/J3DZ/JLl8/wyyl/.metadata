@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Submit Claim Button",
+  "Description": "Submit claim button of the institutional claim entry form",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "wyyl1SRCf02Tp-E4rK3ATg",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/wyyl1SRCf02Tp-E4rK3ATg",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:35:42.4473593Z",
+  "Updated": "2026-12-11T23:35:42.4473593Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Episode End Date Input",
+  "Description": "Episode end date (MM/dd/yyyy) text box on the HH PPS episode form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ia6TdFKXgUuXMworMjL9RQ",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/ia6TdFKXgUuXMworMjL9RQ",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:35:15.0317939Z",
+  "Updated": "2026-12-11T23:35:15.0317939Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

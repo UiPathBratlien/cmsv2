@@ -1,0 +1,15 @@
+﻿{
+  "Name": "History Inquire Button",
+  "Description": "Inquire button of the MSP history inquiry form",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "a1qvrE3UjUy3BVecDbSmLA",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/a1qvrE3UjUy3BVecDbSmLA",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:45.5700805Z",
+  "Updated": "2026-12-11T23:34:45.5700805Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

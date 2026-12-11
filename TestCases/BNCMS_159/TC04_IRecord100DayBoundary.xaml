@@ -1,18 +1,22 @@
-<Activity mc:Ignorable="sap sap2010 sads" x:Class="TestCases_BNCMS_159_TC04_IRecord100DayBoundary" this:TestCases_BNCMS_159_TC04_IRecord100DayBoundary.in_Hicn="TODO: valid HICN" this:TestCases_BNCMS_159_TC04_IRecord100DayBoundary.in_MspType="TODO: MSP type" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sads="http://schemas.microsoft.com/netfx/2010/xaml/activities/debugger" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="TestCases_BNCMS_159_TC04_IRecord100DayBoundary" this:TestCases_BNCMS_159_TC04_IRecord100DayBoundary.in_Hicn="TODO: valid HICN" this:TestCases_BNCMS_159_TC04_IRecord100DayBoundary.in_MspType="TODO: MSP type" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
     <x:Property Name="in_Hicn" Type="InArgument(x:String)" />
     <x:Property Name="in_MspType" Type="InArgument(x:String)" />
   </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
       <x:String>System</x:String>
       <x:String>System.Activities</x:String>
       <x:String>System.Activities.Statements</x:String>
       <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
       <x:String>System.Globalization</x:String>
       <x:String>System.Linq</x:String>
       <x:String>System.Text.RegularExpressions</x:String>
-      <x:String>Microsoft.VisualBasic</x:String>
       <x:String>UiPath.Core</x:String>
       <x:String>UiPath.Core.Activities</x:String>
       <x:String>UiPath.Testing.Activities</x:String>
@@ -29,6 +33,9 @@
       <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities</AssemblyReference>
       <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence DisplayName="BNCMS:159 TC04 CWF behavior at exactly 100-day boundary between incoming 'I' record and existing MSP record of same type" sap2010:WorkflowViewState.IdRef="Sequence_1">
@@ -45,62 +52,51 @@
       <Variable x:TypeArguments="x:String" Name="plus101ErrorCodes" />
       <Variable x:TypeArguments="x:String" Name="historyText" />
     </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
     <Sequence DisplayName="... Given" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <ui:MultipleAssign DisplayName="Set base date and effective dates (base plus 100 and plus 101 days)" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
         <ui:MultipleAssign.AssignOperations>
           <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
             <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
               <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="s:DateTime">
-                  <VisualBasicReference x:TypeArguments="s:DateTime" ExpressionText="baseDate" />
-                </OutArgument>
+                <OutArgument x:TypeArguments="s:DateTime">[baseDate]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="s:DateTime">
-                  <VisualBasicValue x:TypeArguments="s:DateTime" ExpressionText="Date.Today.AddDays(-150)" />
-                </InArgument>
+                <InArgument x:TypeArguments="s:DateTime">[Date.Today.AddDays(-150)]</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
             <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
               <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="x:String">
-                  <VisualBasicReference x:TypeArguments="x:String" ExpressionText="existingEffectiveDate" />
-                </OutArgument>
+                <OutArgument x:TypeArguments="x:String">[existingEffectiveDate]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">
-                  <VisualBasicValue x:TypeArguments="x:String" ExpressionText="baseDate.ToString(&quot;MM/dd/yyyy&quot;, CultureInfo.InvariantCulture)" />
-                </InArgument>
+                <InArgument x:TypeArguments="x:String">[baseDate.ToString("MM/dd/yyyy", CultureInfo.InvariantCulture)]</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
             <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
               <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="x:String">
-                  <VisualBasicReference x:TypeArguments="x:String" ExpressionText="plus100EffectiveDate" />
-                </OutArgument>
+                <OutArgument x:TypeArguments="x:String">[plus100EffectiveDate]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">
-                  <VisualBasicValue x:TypeArguments="x:String" ExpressionText="baseDate.AddDays(100).ToString(&quot;MM/dd/yyyy&quot;, CultureInfo.InvariantCulture)" />
-                </InArgument>
+                <InArgument x:TypeArguments="x:String">[baseDate.AddDays(100).ToString("MM/dd/yyyy", CultureInfo.InvariantCulture)]</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
             <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
               <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="x:String">
-                  <VisualBasicReference x:TypeArguments="x:String" ExpressionText="plus101EffectiveDate" />
-                </OutArgument>
+                <OutArgument x:TypeArguments="x:String">[plus101EffectiveDate]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">
-                  <VisualBasicValue x:TypeArguments="x:String" ExpressionText="baseDate.AddDays(101).ToString(&quot;MM/dd/yyyy&quot;, CultureInfo.InvariantCulture)" />
-                </InArgument>
+                <InArgument x:TypeArguments="x:String">[baseDate.AddDays(101).ToString("MM/dd/yyyy", CultureInfo.InvariantCulture)]</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
           </scg:List>
         </ui:MultipleAssign.AssignOperations>
       </ui:MultipleAssign>
-      <ui:InvokeWorkflowFile DisplayName="Seed existing MSP record (validity 'Y', open) effective on base date" UnSafe="False" WorkflowFileName="Workflows\CWF\PostMspRecord.xaml" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1">
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Seed existing MSP record (validity 'Y', open) effective on base date" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Workflows\CWF\PostMspRecord.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_Hicn">[in_Hicn]</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_MspType">[in_MspType]</InArgument>
@@ -111,7 +107,7 @@
           <OutArgument x:TypeArguments="x:String" x:Key="out_ErrorCodes">[seedErrorCodes]</OutArgument>
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="False" DisplayName="Precondition - seeded MSP record was accepted" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_1">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="False" DisplayName="Precondition - seeded MSP record was accepted" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_1" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[seedDisposition]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -121,7 +117,7 @@
       </uta:VerifyExpressionWithOperator>
     </Sequence>
     <Sequence DisplayName="... When" sap2010:WorkflowViewState.IdRef="Sequence_3">
-      <ui:InvokeWorkflowFile DisplayName="Submit 'I' record effective base plus 100 days" UnSafe="False" WorkflowFileName="Workflows\CWF\PostMspRecord.xaml" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2">
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Submit 'I' record effective base plus 100 days" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Workflows\CWF\PostMspRecord.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_Hicn">[in_Hicn]</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_MspType">[in_MspType]</InArgument>
@@ -132,7 +128,7 @@
           <OutArgument x:TypeArguments="x:String" x:Key="out_ErrorCodes">[plus100ErrorCodes]</OutArgument>
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
-      <ui:InvokeWorkflowFile DisplayName="Submit 'I' record effective base plus 101 days" UnSafe="False" WorkflowFileName="Workflows\CWF\PostMspRecord.xaml" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3">
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Submit 'I' record effective base plus 101 days" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Workflows\CWF\PostMspRecord.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_Hicn">[in_Hicn]</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_MspType">[in_MspType]</InArgument>
@@ -143,7 +139,7 @@
           <OutArgument x:TypeArguments="x:String" x:Key="out_ErrorCodes">[plus101ErrorCodes]</OutArgument>
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
-      <ui:InvokeWorkflowFile DisplayName="Retrieve beneficiary MSP record history" UnSafe="False" WorkflowFileName="Workflows\CWF\ReadMspHistory.xaml" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4">
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Retrieve beneficiary MSP record history" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="Workflows\CWF\ReadMspHistory.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_Hicn">[in_Hicn]</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_MspType">[in_MspType]</InArgument>
@@ -152,7 +148,7 @@
       </ui:InvokeWorkflowFile>
     </Sequence>
     <Sequence DisplayName="... Then" sap2010:WorkflowViewState.IdRef="Sequence_4">
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-100-day 'I' record was rejected" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_2">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-100-day 'I' record was rejected" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_2" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[plus100Disposition]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -160,7 +156,7 @@
           <InArgument x:TypeArguments="x:String">(?i)reject</InArgument>
         </uta:VerifyExpressionWithOperator.SecondExpression>
       </uta:VerifyExpressionWithOperator>
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-100-day record returned SP 20" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_3">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-100-day record returned SP 20" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_3" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[plus100ErrorCodes]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -168,7 +164,7 @@
           <InArgument x:TypeArguments="x:String">SP\s*20</InArgument>
         </uta:VerifyExpressionWithOperator.SecondExpression>
       </uta:VerifyExpressionWithOperator>
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-101-day 'I' record was accepted" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_4">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-101-day 'I' record was accepted" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_4" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[plus101Disposition]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -176,8 +172,8 @@
           <InArgument x:TypeArguments="x:String">(?i)accept</InArgument>
         </uta:VerifyExpressionWithOperator.SecondExpression>
       </uta:VerifyExpressionWithOperator>
-      <uta:VerifyExpression AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-101-day record returned no SP 20" Expression="[Not Regex.IsMatch(If(plus101ErrorCodes, String.Empty), &quot;SP\s*20&quot;)]" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpression_1" />
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-101-day record is posted in MSP history" Operator="Contains" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_5">
+      <uta:VerifyExpression AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-101-day record returned no SP 20" Expression="[Not Regex.IsMatch(If(plus101ErrorCodes, String.Empty), &quot;SP\s*20&quot;)]" sap2010:WorkflowViewState.IdRef="VerifyExpression_1" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" />
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-101-day record is posted in MSP history" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_5" Operator="Contains" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[historyText]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -185,7 +181,7 @@
           <InArgument x:TypeArguments="x:String">[plus101EffectiveDate]</InArgument>
         </uta:VerifyExpressionWithOperator.SecondExpression>
       </uta:VerifyExpressionWithOperator>
-      <uta:VerifyExpression AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-100-day record is not posted in MSP history" Expression="[Not If(historyText, String.Empty).Contains(plus100EffectiveDate)]" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpression_2" />
+      <uta:VerifyExpression AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify plus-100-day record is not posted in MSP history" Expression="[Not If(historyText, String.Empty).Contains(plus100EffectiveDate)]" sap2010:WorkflowViewState.IdRef="VerifyExpression_2" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" />
     </Sequence>
   </Sequence>
 </Activity>

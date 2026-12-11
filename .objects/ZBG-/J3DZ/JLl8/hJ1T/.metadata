@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP History Table",
+  "Description": "MSP record history table listing the records on file, below the inquiry form",
+  "Type": "Element",
+  "TaxonomyType": "Table",
+  "Id": "hJ1TBXtS7EKh8AjJfj4hkA",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/hJ1TBXtS7EKh8AjJfj4hkA",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:45.6117948Z",
+  "Updated": "2026-12-11T23:34:45.6117948Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

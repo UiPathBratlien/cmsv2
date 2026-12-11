@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Claim Revenue Code Input",
+  "Description": "Revenue code text box on the institutional claim entry form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "twb6Bhq3MUaJAwim1IyauA",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/twb6Bhq3MUaJAwim1IyauA",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:35:42.3065418Z",
+  "Updated": "2026-12-11T23:35:42.3065418Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

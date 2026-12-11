@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP HICN Input",
+  "Description": "Beneficiary HICN text box on the MSP record entry form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "kD60XQr7T0u7N5GKJ1RHUg",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/kD60XQr7T0u7N5GKJ1RHUg",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.3206291Z",
+  "Updated": "2026-12-11T23:34:05.3206291Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Claim MSN Messages Value",
+  "Description": "MSN messages value in the claim entry result panel",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Lu0r-TmvV0mqpF88r8EczQ",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/Lu0r-TmvV0mqpF88r8EczQ",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:35:42.5929109Z",
+  "Updated": "2026-12-11T23:35:42.5929109Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

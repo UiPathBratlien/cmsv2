@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP Error Codes Value",
+  "Description": "Error codes value in the MSP record entry result panel",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "fkCOTo8Hf0-KtMY64qpytA",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/fkCOTo8Hf0-KtMY64qpytA",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.8903553Z",
+  "Updated": "2026-12-11T23:34:05.8903553Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

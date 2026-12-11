@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010 sads" x:Class="TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_Hicn="TODO: valid HICN" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_EpisodeProviderNumber="TODO: HH episode provider number" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_OtherProviderNumber="TODO: non-episode provider number" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_EpisodeStartDate="TODO: episode start date MM/dd/yyyy" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_EpisodeEndDate="TODO: episode end date MM/dd/yyyy" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_BillType="TODO: bill type 34X" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sads="http://schemas.microsoft.com/netfx/2010/xaml/activities/debugger" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_Hicn="TODO: valid HICN" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_EpisodeProviderNumber="TODO: HH episode provider number" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_OtherProviderNumber="TODO: non-episode provider number" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_EpisodeStartDate="TODO: episode start date MM/dd/yyyy" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_EpisodeEndDate="TODO: episode end date MM/dd/yyyy" this:TestCases_BNCMS_160_TC04_CalcitoninClaimOct2000Boundary_Triggers5384.in_BillType="TODO: bill type 34X" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
     <x:Property Name="in_Hicn" Type="InArgument(x:String)" />
     <x:Property Name="in_EpisodeProviderNumber" Type="InArgument(x:String)" />
@@ -7,14 +7,18 @@
     <x:Property Name="in_EpisodeEndDate" Type="InArgument(x:String)" />
     <x:Property Name="in_BillType" Type="InArgument(x:String)" />
   </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
       <x:String>System</x:String>
       <x:String>System.Activities</x:String>
       <x:String>System.Activities.Statements</x:String>
       <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
       <x:String>System.Linq</x:String>
-      <x:String>Microsoft.VisualBasic</x:String>
       <x:String>UiPath.Core</x:String>
       <x:String>UiPath.Core.Activities</x:String>
       <x:String>UiPath.Testing.Activities</x:String>
@@ -30,6 +34,9 @@
       <AssemblyReference>System.Linq</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities</AssemblyReference>
       <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence DisplayName="BNCMS:160 TC04 Calcitonin injection claim with date of service exactly on October 1, 2000 triggers edit 5384 for different provider" sap2010:WorkflowViewState.IdRef="Sequence_1">
@@ -42,8 +49,13 @@
       <Variable x:TypeArguments="x:String" Name="sep30EditCodes" />
       <Variable x:TypeArguments="x:String" Name="sep30MsnText" />
     </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
     <Sequence DisplayName="... Given" sap2010:WorkflowViewState.IdRef="Sequence_2">
-      <ui:InvokeWorkflowFile DisplayName="Post open HH PPS episode covering 10/01/2000 for the episode provider" UnSafe="False" WorkflowFileName="Workflows\CWF\PostHhEpisode.xaml" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1">
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Post open HH PPS episode covering 10/01/2000 for the episode provider" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Workflows\CWF\PostHhEpisode.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_Hicn">[in_Hicn]</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_ProviderNumber">[in_EpisodeProviderNumber]</InArgument>
@@ -53,7 +65,7 @@
           <OutArgument x:TypeArguments="x:String" x:Key="out_Disposition">[episodeDisposition]</OutArgument>
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="False" DisplayName="Precondition - HH PPS episode was posted" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_1">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="False" DisplayName="Precondition - HH PPS episode was posted" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_1" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[episodeDisposition]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -63,7 +75,7 @@
       </uta:VerifyExpressionWithOperator>
     </Sequence>
     <Sequence DisplayName="... When" sap2010:WorkflowViewState.IdRef="Sequence_3">
-      <ui:InvokeWorkflowFile DisplayName="Submit 34X claim dated 10/01/2000 from a non-episode provider" UnSafe="False" WorkflowFileName="Workflows\CWF\SubmitInstitutionalClaim.xaml" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2">
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Submit 34X claim dated 10/01/2000 from a non-episode provider" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Workflows\CWF\SubmitInstitutionalClaim.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_Hicn">[in_Hicn]</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_ProviderNumber">[in_OtherProviderNumber]</InArgument>
@@ -76,7 +88,7 @@
           <OutArgument x:TypeArguments="x:String" x:Key="out_MsnText">[oct1MsnText]</OutArgument>
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
-      <ui:InvokeWorkflowFile DisplayName="Resubmit otherwise identical claim dated 09/30/2000" UnSafe="False" WorkflowFileName="Workflows\CWF\SubmitInstitutionalClaim.xaml" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3">
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Resubmit otherwise identical claim dated 09/30/2000" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Workflows\CWF\SubmitInstitutionalClaim.xaml">
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_Hicn">[in_Hicn]</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_ProviderNumber">[in_OtherProviderNumber]</InArgument>
@@ -91,7 +103,7 @@
       </ui:InvokeWorkflowFile>
     </Sequence>
     <Sequence DisplayName="... Then" sap2010:WorkflowViewState.IdRef="Sequence_4">
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 10/01/2000 claim was rejected" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_2">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 10/01/2000 claim was rejected" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_2" Operator="RegexMatch" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[oct1ClaimStatus]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -99,7 +111,7 @@
           <InArgument x:TypeArguments="x:String">(?i)reject|den</InArgument>
         </uta:VerifyExpressionWithOperator.SecondExpression>
       </uta:VerifyExpressionWithOperator>
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 10/01/2000 claim carries edit 5384" Operator="Contains" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_3">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 10/01/2000 claim carries edit 5384" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_3" Operator="Contains" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[oct1EditCodes]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -107,7 +119,7 @@
           <InArgument x:TypeArguments="x:String">5384</InArgument>
         </uta:VerifyExpressionWithOperator.SecondExpression>
       </uta:VerifyExpressionWithOperator>
-      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 10/01/2000 claim generated MSN 26.4" Operator="Contains" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_4">
+      <uta:VerifyExpressionWithOperator AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 10/01/2000 claim generated MSN 26.4" sap2010:WorkflowViewState.IdRef="VerifyExpressionWithOperator_4" Operator="Contains" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False">
         <uta:VerifyExpressionWithOperator.FirstExpression>
           <InArgument x:TypeArguments="x:String">[oct1MsnText]</InArgument>
         </uta:VerifyExpressionWithOperator.FirstExpression>
@@ -115,7 +127,7 @@
           <InArgument x:TypeArguments="x:String">This service is not covered when performed by this provider.</InArgument>
         </uta:VerifyExpressionWithOperator.SecondExpression>
       </uta:VerifyExpressionWithOperator>
-      <uta:VerifyExpression AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 09/30/2000 claim does not carry edit 5384" Expression="[Not If(sep30EditCodes, String.Empty).Contains(&quot;5384&quot;)]" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" sap2010:WorkflowViewState.IdRef="VerifyExpression_1" />
+      <uta:VerifyExpression AlternativeVerificationTitle="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify 09/30/2000 claim does not carry edit 5384" Expression="[Not If(sep30EditCodes, String.Empty).Contains(&quot;5384&quot;)]" sap2010:WorkflowViewState.IdRef="VerifyExpression_1" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" />
     </Sequence>
   </Sequence>
 </Activity>

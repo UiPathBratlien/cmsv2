@@ -1,0 +1,15 @@
+﻿{
+  "Name": "History MSP Type Input",
+  "Description": "MSP type filter text box on the MSP history inquiry form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "P9hcrnYY0UmF3WvgQJfoBg",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/P9hcrnYY0UmF3WvgQJfoBg",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:45.5290241Z",
+  "Updated": "2026-12-11T23:34:45.5290241Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

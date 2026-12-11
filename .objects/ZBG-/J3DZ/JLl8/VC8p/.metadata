@@ -1,0 +1,15 @@
+﻿{
+  "Name": "HH Episode Tab",
+  "Description": "Tab that opens the Home Health PPS episode screen, in the screen tab list",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "VC8p9xYUsk-0wGqbeE5apQ",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/VC8p9xYUsk-0wGqbeE5apQ",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.2308511Z",
+  "Updated": "2026-12-11T23:34:05.2308511Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

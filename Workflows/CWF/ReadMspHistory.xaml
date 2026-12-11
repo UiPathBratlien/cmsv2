@@ -1,9 +1,10 @@
-<Activity mc:Ignorable="sap sap2010 sads" x:Class="Workflows_CWF_ReadMspHistory" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sads="http://schemas.microsoft.com/netfx/2010/xaml/activities/debugger" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap2010" x:Class="Workflows_CWF_ReadMspHistory" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
     <x:Property Name="in_Hicn" Type="InArgument(x:String)" />
     <x:Property Name="in_MspType" Type="InArgument(x:String)" />
     <x:Property Name="out_HistoryText" Type="OutArgument(x:String)" />
   </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
       <x:String>System</x:String>
@@ -34,14 +35,28 @@
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence DisplayName="Read MSP record history on CWF" sap2010:WorkflowViewState.IdRef="Sequence_1">
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="TODO Indicate — Use Application (CWF MSP history inquiry screen)" HealingAgentBehavior="Job" IsDisplayNameAuto="False" ScopeGuid="808ae4ec-0915-461a-8430-589b8e82a9e0" Version="V2" sap2010:WorkflowViewState.IdRef="NApplicationCard_1">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application (CWF MSP history inquiry screen)" HealingAgentBehavior="Job" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="808ae4ec-0915-461a-8430-589b8e82a9e0" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
           <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_2">
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="TODO Indicate — Type beneficiary HICN" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" Text="[in_Hicn]" Version="V5" sap2010:WorkflowViewState.IdRef="NTypeInto_1">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Open the MSP history tab" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="nz9CwX-SZE-gwo9RorCEvA" DesignTimeRectangle="843, 550, 252, 80" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='MSP history' id='tab-history' tag='BUTTON' /&gt;" Guid="0d343d2d-5d4d-4821-bcf1-4e9843fb1f56" InformativeScreenshot="780b31763ebc879bcbc0e104a491b23d.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/1uc9MKXCpkGY3VslSvTYcg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type beneficiary HICN" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_1" Text="[in_Hicn]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="fii3uWGQnUiILbCYoLtcWQ" DesignTimeRectangle="558, 1057, 892, 90" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='MSP history inquiry' parentid='radix-_r_*_-content-history' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='hist-hicn' tag='INPUT' type='' aaname='Beneficiary HICN' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3bdaf466-c803-4b03-a8c1-5952fff1aa53" InformativeScreenshot="66704b2cfe7b816090796f202d20c1e6.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/u9OSwx3lb0-BcPd0YyXqdg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="558, 1002, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' aaname='Beneficiary HICN' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='Beneficiary HICN' /&gt;" Guid="3f0ae957-f1f8-4651-ae0b-5b62ab6833b8" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
               <uix:NTypeInto.VerifyOptions>
                 <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
                   <uix:VerifyExecutionTypeIntoOptions.Retry>
@@ -53,7 +68,16 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="TODO Indicate — Type MSP type filter" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" Text="[in_MspType]" Version="V5" sap2010:WorkflowViewState.IdRef="NTypeInto_2">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type MSP type filter" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_2" Text="[in_MspType]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="fYIc_6ggL0u5CHWbs_6DQA" DesignTimeRectangle="1490, 1057, 892, 90" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='MSP history inquiry' parentid='radix-_r_*_-content-history' tag='FORM' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='hist-type' tag='INPUT' type='' aaname='MSP type filter' matching:id='fuzzy' fuzzylevel:id='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a78f19e6-c9fb-464c-a590-042c80b0bff3" InformativeScreenshot="39cfa6340bac6fcc76ee79daa432b5cb.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/P9hcrnYY0UmF3WvgQJfoBg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="1490, 1002, 892, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='MSP type filter' tag='LABEL' type='' class='inline-block text-xs peer-disabled:cursor-not-allowed peer-disabled:opacity-70 font-medium text-foreground' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='MSP type filter' /&gt;" Guid="8918390e-a080-4813-acfb-fd3fd82d8d7a" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
               <uix:NTypeInto.VerifyOptions>
                 <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
                   <uix:VerifyExecutionTypeIntoOptions.Retry>
@@ -65,8 +89,16 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="TODO Indicate — Click Inquire" HealingAgentBehavior="SameAsCard" KeyModifiers="None" MouseButton="Left" Version="V5" sap2010:WorkflowViewState.IdRef="NClick_1" />
-            <uix:NGetText DisplayName="TODO Indicate — Read MSP record history" HealingAgentBehavior="SameAsCard" TextString="[out_HistoryText]" Version="V5" sap2010:WorkflowViewState.IdRef="NGetText_1" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click Inquire" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="NHVc0iBWI0OPM_qCpm-Omw" DesignTimeRectangle="558, 1242, 193, 100" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='MSP history inquiry' tag='FORM' visibleinnertext='*Blank = all types*' /&gt;&lt;webctrl id='hist-inquire' tag='BUTTON' /&gt;" Guid="e375ac61-cf2e-45e8-a9aa-1d34ceb1821d" InformativeScreenshot="a0e5bb0cd34f4bac9320d929eb066299.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/a1qvrE3UjUy3BVecDbSmLA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NGetText DisplayName="Read MSP record history" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NGetText_1" TextString="[out_HistoryText]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable ContentHash="aER77-gg7ECzmGT800uwoQ" DesignTimeRectangle="560, 1404, 2752, 251" ElementType="Table" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='hist-table' tag='TABLE' /&gt;" Guid="09f4c131-e39a-46e4-be3b-5e4411c4f8d4" InformativeScreenshot="b56d69bc97e47f24e48065b35ca411e9.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/hJ1TBXtS7EKh8AjJfj4hkA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NGetText.Target>
+            </uix:NGetText>
           </Sequence>
         </ActivityAction>
       </uix:NApplicationCard.Body>
@@ -78,7 +110,11 @@
         </ActivityFunc>
       </uix:NApplicationCard.OCREngine>
       <uix:NApplicationCard.TargetApp>
-        <uix:TargetApp Area="0, 0, 0, 0" Version="V3" />
+        <uix:TargetApp Area="-16, -16, 3872, 2312" BrowserType="Chrome" ContentHash="TT4jmNxfeEW99KKlqN4lkg" InformativeScreenshot="55f8d0aba5e5c5f6d633d5f40ea60965.jpg" Reference="O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ" Selector="&lt;html app='chrome.exe' title='CWF Simulator' url='https://uipathlabstestcloud.staging.uipath.host/cwf-simulator*' /&gt;" Url="https://uipathlabstestcloud.staging.uipath.host/cwf-simulator" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
       </uix:NApplicationCard.TargetApp>
     </uix:NApplicationCard>
   </Sequence>

@@ -17,7 +17,7 @@
 
 ## Conventions and state
 
-- UI targets are placeholders: every UIA activity's DisplayName starts with `TODO Indicate`. `validate`/`build` report "Target or Input UI Element must be set" / "Use Application/Browser activity is not yet configured" for these until targets are captured; nothing else should fail.
+- UI targets are captured against the deployed CWF Simulator web app (`https://uipathlabstestcloud.staging.uipath.host/cwf-simulator`) in Object Repository app "CWF Simulator", one screen "CWF Simulator" holding all four tabs' elements. Each `Workflows/CWF` workflow clicks its tab first; cards use `InteractionMode="DebuggerApi"` (Chromium API). The app needs a signed-in UiPath session in Chrome. `validate`/`build` are clean.
 - Assertions use Verify Expression / Verify Expression With Operator; Given-section precondition checks use `ContinueOnFailure=False`.
 - Dates are typed as `MM/dd/yyyy` strings (InvariantCulture).
 - Source of the manual cases: `..\req-reviewer\output\clm104_testcases.json`; requirement source PDF `clm104c27_cwf_ph3_June22-03.pdf`.

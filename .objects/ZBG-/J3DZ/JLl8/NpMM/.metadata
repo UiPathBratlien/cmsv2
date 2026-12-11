@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Episode Disposition Value",
+  "Description": "Disposition value in the HH PPS episode result panel",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "NpMMxPurVUipQqL_bqfCCw",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/NpMMxPurVUipQqL_bqfCCw",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:35:15.1731916Z",
+  "Updated": "2026-12-11T23:35:15.1731916Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

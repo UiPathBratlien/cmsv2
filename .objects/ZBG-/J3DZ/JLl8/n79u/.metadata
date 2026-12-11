@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MSP Validity Indicator Input",
+  "Description": "Validity indicator (I or Y) text box on the MSP record entry form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "n79uRUKpHUaLdd9l4k1qpA",
+  "Reference": "O1dycADOQk2aqTrLOIcJFg/n79uRUKpHUaLdd9l4k1qpA",
+  "ParentRef": "O1dycADOQk2aqTrLOIcJFg/JLl8UcXEKkSay-aVCm1eVQ",
+  "Created": "2026-12-11T23:34:05.4508744Z",
+  "Updated": "2026-12-11T23:34:05.4508744Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
